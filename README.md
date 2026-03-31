@@ -97,6 +97,6 @@ Files Included
 
 ---
 
-## 🚀 Conclusion
+Conclusion
 
 Git is a powerful open-source tool that has transformed software development. It provides flexibility, transparency, and efficient collaboration, making it essential for modern development workflows.
